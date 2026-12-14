@@ -1,7 +1,7 @@
 // Konfigurasi
 const CONFIG = {
   examDuration: 30 * 60, // 30 menit dalam detik
-  gasEndpoint: "https://script.google.com/macros/s/AKfycbxuO4bCT8PKhXk4Pop-wySU9TK2XVrZN7n86Mjnk9p1tM4X3STSONQN70s7JvcwCFBv/exec" // Update setelah deploy
+  gasEndpoint: "https://script.google.com/macros/s/AKfycbyeZ40f0ehJn38_f4c0hsckCL0WsDBkBgp3CMb56haw5dLCjqwTw4u8gD_btvgAc0fM/exec" // Update setelah deploy
 };
 
 // State
