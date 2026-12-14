@@ -1,7 +1,7 @@
 // Konfigurasi
 const CONFIG = {
   examDuration: 30 * 60, // 30 menit dalam detik
-  gasEndpoint: "GANTI_DENGAN_URL_WEB_APP_GOOGLE_APPS_SCRIPT_ANDA" // Update setelah deploy
+  gasEndpoint: "https://script.google.com/macros/s/AKfycbyeZ40f0ehJn38_f4c0hsckCL0WsDBkBgp3CMb56haw5dLCjqwTw4u8gD_btvgAc0fM/exec" // Update setelah deploy
 };
 
 // State
