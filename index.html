@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aplikasi Ujian Online</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- KaTeX for Math Rendering -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Ujian Online</h1>
+    <button id="theme-toggle" aria-label="Toggle Dark Mode">🌓</button>
+  </header>
+
+  <main>
+    <!-- Halaman Login -->
+    <section id="login-page" class="page active">
+      <div class="card">
+        <h2>Masuk Ujian</h2>
+        <form id="login-form">
+          <div class="form-group">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" required placeholder="Masukkan nama">
+          </div>
+          <div class="form-group">
+            <label for="kelas">Kelas</label>
+            <input type="text" id="kelas" required placeholder="Contoh: IX-A">
+          </div>
+          <div class="form-group">
+            <label for="nis">NIS</label>
+            <input type="text" id="nis" required placeholder="Nomor Induk Siswa">
+          </div>
+          <button type="submit" class="btn-primary">Mulai Ujian</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Halaman Ujian -->
+    <section id="exam-page" class="page">
+      <div class="exam-header">
+        <div class="user-info">
+          <span id="display-nama"></span> | <span id="display-nis"></span>
+        </div>
+        <div class="timer" id="timer">30:00</div>
+      </div>
+      
+      <div class="exam-layout">
+        <aside class="sidebar">
+          <h3>Navigasi Soal</h3>
+          <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+          <p id="progress-text">Soal 1 dari 10</p>
+          <div class="question-nav" id="question-nav"></div>
+          <button id="finish-btn" class="btn-danger">Selesai & Kirim</button>
+        </aside>
+
+        <div class="question-area">
+          <div id="question-container" class="card"></div>
+          <div class="question-actions">
+            <button id="prev-btn" class="btn-secondary" disabled>Sebelumnya</button>
+            <button id="next-btn" class="btn-primary">Selanjutnya</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Halaman Hasil -->
+    <section id="result-page" class="page">
+      <div class="card result-card">
+        <h2>Hasil Ujian</h2>
+        <div class="score-display">
+          <span id="final-score">0</span>
+          <p>Skor Akhir</p>
+        </div>
+        <div id="submission-status" class="status-message"></div>
+        <div class="summary" id="answer-summary"></div>
+        <button onclick="location.reload()" class="btn-primary">Kembali ke Awal</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
